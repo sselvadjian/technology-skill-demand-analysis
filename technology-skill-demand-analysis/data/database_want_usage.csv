@@ -1,0 +1,36 @@
+database,Count
+PostgreSQL,24005
+SQLite,13489
+MySQL,12269
+MongoDB,10982
+Redis,10847
+Microsoft SQL Server,7905
+Elasticsearch,6246
+MariaDB,5947
+Dynamodb,3503
+Supabase,2930
+Oracle,2636
+BigQuery,2554
+Firebase Realtime Database,2536
+Cassandra,2399
+Cloud Firestore,2119
+Snowflake,1784
+Cosmos DB,1764
+Neo4J,1570
+DuckDB,1468
+Clickhouse,1328
+Databricks SQL,1218
+Cockroachdb,1157
+InfluxDB,1090
+H2,1040
+Microsoft Access,662
+Couch DB,620
+Solr,558
+Firebird,450
+IBM DB2,406
+Datomic,404
+Couchbase,385
+EventStoreDB,372
+Presto,319
+TiDB,255
+RavenDB,222
